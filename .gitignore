@@ -9,3 +9,6 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 *.zip
+data/extraction_cache/*.json
+uploads/
+vendor_onboarding.db
