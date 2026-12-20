@@ -12,3 +12,6 @@ __pycache__/
 data/extraction_cache/*.json
 uploads/
 vendor_onboarding.db
+data/extraction_cache/*.json
+uploads/
+vendor_onboarding.db
